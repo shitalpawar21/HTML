@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    /* Body Styling */
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        margin: 0;
+        padding: 40px 15px;
+    }
+
+    /* Heading Styling */
+    h1 {
+        text-align: center;
+        color: white;
+        margin-bottom: 25px;
+        font-size: 32px;
+    }
+
+    /* Form Styling */
+    form {
+        background-color: white;
+        max-width: 450px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Div Styling */
+    form div {
+        margin-bottom: 18px;
+    }
+
+    /* Label Styling */
+    label {
+        display: inline-block;
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 8px;
+    }
+
+    /* Input, Select and Textarea */
+    input:not([type="radio"]):not([type="checkbox"]),
+    select,
+    textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #ccc;
+        border-radius: 7px;
+        box-sizing: border-box;
+        font-size: 14px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    /* Focus Effect */
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #764ba2;
+        box-shadow: 0 0 5px rgba(118, 75, 162, 0.4);
+    }
+
+    /* Radio Button and Checkbox */
+    input[type="radio"],
+    input[type="checkbox"] {
+        accent-color: #764ba2;
+        cursor: pointer;
+    }
+
+    /* Subscription Heading */
+    form p {
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 12px;
+    }
+
+    /* Radio Labels */
+    input[type="radio"] + label {
+        margin-right: 12px;
+        font-weight: normal;
+    }
+
+    /* Checkbox Label */
+    input[type="checkbox"] + label {
+        font-weight: normal;
+    }
+
+    /* Textarea */
+    textarea {
+        resize: vertical;
+    }
+
+    /* Submit Button */
+    button {
+        width: 100%;
+        padding: 13px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    /* Button Hover Effect */
+    button:hover {
+        background: linear-gradient(135deg, #764ba2, #667eea);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 500px) {
+        form {
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+    <h1>form in HTML</h1>
+
+    <form action="/Submit.php">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Enter name">
+        </div>
+
+        <div>
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" placeholder="Enter phone no">
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Enter email id" required>
+
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter password">
+        </div>
+
+        <div>
+            <label for="DOB">Date of birth</label>
+            <input id="DOB" type="date" required>
+        </div>
+        <!--dropdown select intput -->
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="Other">Other</option>
+
+            </select>
+        </div>
+        <div>
+            <!--Radio button-->
+            <p> Subcriptions plan</p>
+            <input id=" basic" type="radio" name="subcription" value="basic">
+            <label for="basic">basic</label>
+
+            <input id=" premium" type="radio" name="subcription" value="premium">
+            <label for="premium">premium</label>
+
+            <input id=" vip" type="radio" name="subcription" value="vip">
+            <label for="vip">VIP</label>
+        </div>
+
+        <div>
+            <!-- Checkbox -->
+            <input id=" term" type="checkbox" required>
+            <label for="term">I agree for terms and conditions </label>
+
+        </div>
+
+        <div>
+            <!-- Textarea-->
+            <label for="coments">Comments</label>
+            <textarea id="ccomments" placeholder="enter your comments " rows="4"> </textarea>
+        </div>
+
+        <div>
+            <!--submit button -->
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+    <!-- form end-->
+</body>
+
+</html>
