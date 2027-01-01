@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment - MediCare Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Book Your Appointment</h1>
+
+    <nav>
+        <a href="index.html">Home |</a>
+        <a href="about.html">About Us |</a>
+        <a href="departments.html">Departments |</a>
+        <a href="doctors.html">Doctors |</a>
+        <a href="services.html">Services |</a>
+        <a href="appointment.html">Appointments |</a>
+        <a href="contact.html">Contact Us |</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+    <section>
+        <form>
+            <fieldset>
+                <legend>Patient Information</legend>
+
+                <label>Patient Name:</label>
+                <input type="text" placeholder="Enter name">
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter email">
+                <br><br>
+
+                <label>Mobile Number:</label>
+                <input type="tel" placeholder="Enter mobile number">
+                <br><br>
+
+                <label>Department:</label>
+                <input list="departments" placeholder="Select Department">
+
+                <datalist id="departments">
+                    <option value="Cardiology">
+                    <option value="Neurology">
+                    <option value="Orthopedics">
+                    <option value="Pediatrics">
+                </datalist>
+
+                <br><br>
+
+                <label>Appointment Date:</label>
+                <input type="date">
+                <br><br>
+
+                <label>Appointment Time:</label>
+                <input type="time">
+                <br><br>
+
+                <label>Message:</label>
+                <br>
+                <textarea rows="5" cols="30"></textarea>
+
+                <br><br>
+
+                <button type="submit">Book Appointment</button>
+                <button type="reset">Clear</button>
+
+            </fieldset>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <hr>
+
+    <h2>Contact Us</h2>
+
+    <p><b>Hospital Name:</b> MediCare Hospital</p>
+
+    <p><b>Address:</b> Pune, Maharashtra, India</p>
+
+    <p><b>Phone:</b> +91 9876543210</p>
+
+    <p><b>Email:</b> medicare@example.com</p>
+
+    <p><b>Emergency:</b> 24/7 Available</p>
+
+</footer>
+
+</body>
+</html>
